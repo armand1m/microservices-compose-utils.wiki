@@ -1,5 +1,3 @@
-# What is a service
-
 Essentially, a service is some API that exposes methods through HTTP.
 
 ## What a service must know
